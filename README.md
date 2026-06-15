@@ -79,7 +79,7 @@ Traditional single-point verification is **failing**. AI-powered attacks can now
 │   A deepfake can copy your VOICE.                       │
 │   A deepfake CANNOT copy your LIVED EXPERIENCE.         │
 │                                                         │
-│   "What did you spend at Dishoom last Tuesday?"         │
+│   "What did you spend Hackathon last Tuesday?"         │
 │                                                         │
 │   → Real customer: answers instantly           ✅       │
 │   → Attacker with stolen data: has no idea     ❌       │
